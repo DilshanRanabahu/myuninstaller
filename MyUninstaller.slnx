@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyUninstaller/MyUninstaller.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ScanCheck/ScanCheck.csproj" />
+  </Folder>
+</Solution>

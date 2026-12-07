@@ -1,0 +1,31 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Graphite ramp. Surfaces stay neutral, teal is the only accent. -->
+    <SolidColorBrush x:Key="Brush.Sidebar" Color="#0F0F10" />
+    <SolidColorBrush x:Key="Brush.Bg" Color="#141415" />
+    <SolidColorBrush x:Key="Brush.Card" Color="#19191B" />
+    <SolidColorBrush x:Key="Brush.Raised" Color="#232325" />
+    <SolidColorBrush x:Key="Brush.Hover" Color="#1D1D20" />
+    <SolidColorBrush x:Key="Brush.Hairline" Color="#14EDEDED" />
+    <SolidColorBrush x:Key="Brush.HairlineStrong" Color="#26EDEDED" />
+
+    <SolidColorBrush x:Key="Brush.Text" Color="#EDEDED" />
+    <SolidColorBrush x:Key="Brush.TextSecondary" Color="#A1A1A6" />
+    <SolidColorBrush x:Key="Brush.TextMuted" Color="#85858B" />
+
+    <SolidColorBrush x:Key="Brush.Accent" Color="#2BB3A3" />
+    <SolidColorBrush x:Key="Brush.AccentHover" Color="#35C7B6" />
+    <SolidColorBrush x:Key="Brush.AccentText" Color="#4CC9BA" />
+    <SolidColorBrush x:Key="Brush.OnAccent" Color="#0B1715" />
+    <SolidColorBrush x:Key="Brush.Selection" Color="#262BB3A3" />
+
+    <SolidColorBrush x:Key="Brush.Danger" Color="#E5484D" />
+    <SolidColorBrush x:Key="Brush.Positive" Color="#4CC38A" />
+    <SolidColorBrush x:Key="Brush.Warning" Color="#E3A93B" />
+
+    <SolidColorBrush x:Key="Brush.SizeBar" Color="#33EDEDED" />
+    <SolidColorBrush x:Key="Brush.SizeTrack" Color="#0FEDEDED" />
+    <SolidColorBrush x:Key="Brush.Scrim" Color="#99000000" />
+    <SolidColorBrush x:Key="Brush.ScrollThumb" Color="#40EDEDED" />
+    <Color x:Key="Color.DialogShadow">#000000</Color>
+</ResourceDictionary>
