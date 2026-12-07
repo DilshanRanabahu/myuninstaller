@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="assets/icon-1024.png" width="112" alt="MyUninstaller icon">
 </p>
 
@@ -56,7 +56,7 @@ Most uninstallers built into programs leave folders in AppData, keys in the regi
 
 ## Install
 
-1. Download `MyUninstaller-Setup-<version>.exe` from the [latest release](https://github.com/DilshanRanabahu/myuninstallerltw1/releases/latest) and run it. The installer is not code-signed, so if SmartScreen appears, click **More info**, then **Run anyway**
+1. Download `MyUninstaller-Setup-<version>.exe` from the [latest release](https://github.com/DilshanRanabahu/myuninstaller/releases/latest) and run it. The installer is not code-signed, so if SmartScreen appears, click **More info**, then **Run anyway**
 2. Accept the administrator prompt and follow the wizard
 3. Leave "Open MyUninstaller" ticked on the last page
 
